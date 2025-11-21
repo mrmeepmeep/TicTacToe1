@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Delicious Handrawn, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background:linear-gradient(50deg,#0c0a09,#1c1917,#0c0a09);
+    background:linear-gradient(250deg,#0c0a09,#161412,#0c0a09)
+}
+
+#gameboard {
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    
+}
+
+h1 {
+    color: whitesmoke;
+    font-size: 4em;
+}
+.square {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: solid 5px rgba(213, 195, 195, 0.586);
+    border-style:solid;
+    font-size: 4.5rem;
+    color: white;
+  
+} 
+.gametext {
+    font-style: normal;
+    font-size: 3rem;
+    color: white;
+    user-select: none;
+    border-bottom: 1px rgba(245, 245, 245, 0.2) solid;
+    margin-bottom: 50px;
+}
+
+#startBtn,
+#restartBtn {
+    color: rgb(176, 176, 176);
+    background-color: rgb(90, 84, 84);
+    border: none;
+    font-family: Delicious Handrawn, sans-serif;
+    padding: 25px;
+    font-size: 2rem;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+#startBtn:hover {
+    background-color: rgb(69, 62, 62);
+    color: rgb(255, 251, 251);
+}
+#restartBtn {
+    position: absolute;
+    top: 80%;
+    left: 80%;
+    background-color: #00000000;
+    font-size: 1.5rem;
+}
+
+#restartBtn:hover {
+    background-color: rgb(69, 62, 62);
+    color: rgb(255, 251, 251);
+    padding: 20px 25px;
+}
+/* Border styling for gameboard */
+#square-0 {
+    border-top: none;
+    border-left: none;
+    border-bottom: none;
+}
+#square-1 {
+    border-top: none;
+    border-bottom: none;
+    border-right: none;
+}
+#square-2 {
+    border-top: none;
+    border-right: none;
+    border-bottom: none;
+}
+#square-3 {
+    border-left: none;
+    border-bottom: none;
+}
+#square-4 {
+    border-bottom: none;
+    border-right: none;
+}
+#square-5{
+    border-right: none;
+    border-bottom: none;
+}
+#square-6 {
+    border-left: none;
+    border-bottom: none;
+}
+#square-7 {
+    border-bottom: none;
+    border-right: none;
+}
+
+#square-8 {
+    border-right: none;
+    border-bottom: none;
+}
